@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 NEXUS — Formula 1 Car Encyclopedia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#" class="logo">F1<span>NEXUS</span></a>
+  <p class="tag">// CAR ARCHIVE v1.0</p>
+</header>
+
+<main id="gallery-view">
+  <section class="controls">
+    <input id="search" type="search" placeholder="Search car, team, driver...">
+    <select id="season"><option value="all">All seasons</option></select>
+    <select id="team"><option value="all">All teams</option></select>
+    <select id="sort">
+      <option value="year-desc">Newest first</option>
+      <option value="year-asc">Oldest first</option>
+      <option value="name">Name A–Z</option>
+      <option value="wins">Most wins</option>
+    </select>
+  </section>
+  <p id="count" class="count"></p>
+  <section id="grid" class="grid"></section>
+</main>
+
+<main id="detail-view" hidden></main>
+
+<footer>F1 NEXUS · Student project · Figures marked “Not publicly verified” must be checked against FIA / official sources.</footer>
+<script src="script.js"></script>
+</body>
+</html>
