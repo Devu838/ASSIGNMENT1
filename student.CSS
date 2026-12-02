@@ -1,0 +1,106 @@
+
+/* Element selector */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #222;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Inline and block display */
+nav a {
+    display: inline;
+}
+
+header h1 {
+    display: block;
+}
+
+/* Class selector and box model */
+.profile {
+    background-color: white;
+    width: 300px;
+    height: auto;
+    padding: 20px;
+    border: 3px solid navy;
+    margin: 20px auto;
+    text-align: center;
+}
+
+img {
+    border: 2px solid navy;
+    border-radius: 50%;
+}
+
+h2 {
+    color: navy;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin: 20px 0;
+    border: 1px solid navy;
+}
+
+/* ID selector */
+#skills {
+    background-color: #e6f7ff;
+}
+
+#goals {
+    background-color: #fff8dc;
+}
+
+#admission {
+    background-color: #f0fff0;
+}
+
+/* Inline-block display */
+#goals li {
+    display: inline-block;
+    background-color: lightyellow;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid navy;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: lightblue;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
